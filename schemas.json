@@ -1,0 +1,38 @@
+{
+  "orders": {
+    "columns": {
+      "order_id": "INT",
+      "customer_id": "INT",
+      "order_date": "DATE",
+      "amount": "DECIMAL(10,2)"
+    }
+  },
+  "customers": {
+    "columns": {
+      "customer_id": "INT",
+      "customer_name": "VARCHAR(100)",
+      "email": "VARCHAR(255)"
+    }
+  },
+  "fact_sales": {
+    "columns": {
+      "order_id": "INT",
+      "customer_id": "INT",
+      "customer_name": "VARCHAR(100)",
+      "total_amount": "DECIMAL(10,2)",
+      "order_date": "DATE"
+    }
+  },
+  "fact_sales_dummy": {
+    "columns": {
+      "order_id": "INT",
+      "customer_id": "INT",
+      "customer_name": "VARCHAR(100)",
+      "total_amount": "DECIMAL(10,2)",
+      "order_date": "DATE"
+    }
+  },
+  "test": {
+    "columns": {}
+  }
+}
